@@ -1,11 +1,12 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<PackageId>CoreSystem.Idempotency.Redis</PackageId>
-		<Version>2.1.1</Version>
-		<AssemblyVersion>2.1.1</AssemblyVersion>
-		<FileVersion>2.1.1.0</FileVersion>
-		<InformationalVersion>2.1.1</InformationalVersion>
+		<Version>2.1.2</Version>
+		<AssemblyVersion>2.1.2.0</AssemblyVersion>
+		<FileVersion>2.1.2.0</FileVersion>
+		<InformationalVersion>2.1.2</InformationalVersion>
 		<PackageReleaseNotes>
+			2.1.2: Dependency refresh. No code or API changes. Consumes CoreSystem.Idempotency 2.1.2. The Microsoft.Extensions.* graph moves from 10.0.13 to 10.0.15 and protobuf-net from 3.4.30 to 3.4.40 through the refreshed transitive dependencies. CoreSystem.Redis 1.1.1 and StackExchange.Redis 2.13.17 are unchanged.
 			2.1.1: Patch release. Consumes CoreSystem.Idempotency 2.1.1 which exposes Constants.HeaderNames as public.
 			2.1.0: Multi-targeting release. The package now ships net8.0, net9.0 and net10.0 assets instead of net8.0 only, so a project on .NET 9 or .NET 10 gets an assembly compiled for its own target framework.
 			Dependency refresh. No code or API changes.
