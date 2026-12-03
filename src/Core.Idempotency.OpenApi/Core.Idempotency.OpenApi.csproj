@@ -6,10 +6,14 @@
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 
 		<PackageId>CoreSystem.Idempotency.OpenApi</PackageId>
-		<Version>1.0.0</Version>
-		<AssemblyVersion>1.0.0.0</AssemblyVersion>
-		<FileVersion>1.0.0.0</FileVersion>
-		<InformationalVersion>1.0.0</InformationalVersion>
+		<Version>1.0.1</Version>
+		<AssemblyVersion>1.0.1.0</AssemblyVersion>
+		<FileVersion>1.0.1.0</FileVersion>
+		<InformationalVersion>1.0.1</InformationalVersion>
+
+		<PackageReleaseNotes>
+			1.0.1: Documentation and dependency refresh. No code or API changes. The packaged README previously told consumers to call AddIdempotency, a method that does not exist; it now calls AddCoreIdempotency, which is the actual registration entry point in CoreSystem.Idempotency. The README also explains how the filter decides which operations receive the Idempotency-Key header, documents the architecture and how the header is written, and links the OpenApi documentation site. Dependency refresh to CoreSystem.Idempotency 2.1.2 so the declared floor matches the version this assembly was built and tested against.
+		</PackageReleaseNotes>
 		<Authors>Federin Pastor Gutierrez Ortiz</Authors>
 		<Description>OpenAPI/Swagger integration for CoreSystem.Idempotency: documents the Idempotency-Key header on idempotent operations.</Description>
 		<PackageTags>Idempotency;OpenAPI;Swagger;Swashbuckle;ASP.NET Core;.NET8</PackageTags>
