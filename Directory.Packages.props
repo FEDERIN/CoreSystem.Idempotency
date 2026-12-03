@@ -8,6 +8,7 @@
     <PackageVersion Include="CoreSystem.Idempotency" Version="2.1.2" />
     <PackageVersion Include="CoreSystem.Idempotency.OpenApi" Version="1.0.1" />
     <PackageVersion Include="CoreSystem.Idempotency.PostgreSql" Version="2.1.2" />
+    <PackageVersion Include="CoreSystem.Idempotency.Redis" Version="2.1.2" />
     <PackageVersion Include="CoreSystem.Observability.Abstractions" Version="1.1.1" />
     <PackageVersion Include="CoreSystem.Redis" Version="1.1.1" />
     <PackageVersion Include="CoreSystem.Serialization" Version="1.3.1" />
